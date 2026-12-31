@@ -2,9 +2,9 @@
 
 # Kanagaraj M
 
-**Founder of [NoCorps](https://nocorps.org/) · Systems, Full-Stack & AI Agent Infrastructure Engineer**
+**Founder of [NoCorps](https://nocorps.org/) · Systems, Full-Stack & DevOps Engineer**
 
-Building local-first AI agent infrastructure, developer tools, programming languages, and cross-platform apps.
+Building local-first developer infrastructure, automation tools, programming languages, and cross-platform apps.
 
 <p>
   <a href="https://nocorps.org/"><img src="https://img.shields.io/badge/NoCorps-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="NoCorps" /></a>
@@ -28,16 +28,16 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 
 ### Focus
 
-- **AI Agent Infrastructure** — Designing open protocols and local-first runtimes for autonomous agents (MCP, A2A, shared agent memory, browser control, and debugging).
-- **Systems & Languages** — Writing fast, low-overhead CLIs, compilers, and backend services in **Rust**, **Go**, and **C**.
-- **Full-Stack & Cross-Platform** — Shipping developer tools, web apps, and published packages across **TypeScript**, **React**, **Node.js**, and **Flutter / Dart**.
-- **DevOps & Infrastructure** — Containerization, CI/CD pipelines, and automated deployments with **Docker**, **Kubernetes**, **GitHub Actions**, and **Linux**.
+- **Developer Infrastructure:** Designing open protocols and local-first runtimes for workflow automation, shared memory, browser control, and debugging.
+- **Systems & Languages:** Writing fast, low-overhead CLIs, compilers, and backend services in **Rust**, **Go**, and **C**.
+- **Full-Stack & Cross-Platform:** Shipping developer tools, web apps, and published packages across **TypeScript**, **React**, **Node.js**, and **Flutter / Dart**.
+- **DevOps & Cloud:** Containerization, CI/CD pipelines, and automated deployments with **Docker**, **Kubernetes**, **GitHub Actions**, and **Linux**.
 
 ---
 
 ### Latest Spotlight
 
-> **[`go-agent-browser`](https://github.com/KANAGARAJ-M/go-agent-browser)** — Open-source browser plugin for MCP AI assistants with explicit task approval, visible browser execution, and manual sign-in.
+> **[`go-agent-browser`](https://github.com/KANAGARAJ-M/go-agent-browser):** Open-source browser plugin for MCP clients with explicit task approval, visible browser execution, and manual sign-in.
 >
 > `npm install --global go-agent-browser` · [![npm](https://img.shields.io/npm/v/go-agent-browser?style=flat-square&label=npm&color=111827)](https://www.npmjs.com/package/go-agent-browser) [![License: MIT](https://img.shields.io/badge/License-MIT-111827?style=flat-square)](https://github.com/KANAGARAJ-M/go-agent-browser/blob/HEAD/LICENSE)
 
@@ -45,21 +45,21 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 
 ### Open-Source Projects
 
-#### AI Agents & Developer Infrastructure
+#### Developer Infrastructure & Automation
 
 | Project | Description | Stack & Links |
 | :--- | :--- | :--- |
-| **[go-agent-browser](https://github.com/KANAGARAJ-M/go-agent-browser)** | Browser plugin for MCP AI assistants with explicit task approval, visible execution, and manual sign-in. | `Node.js` `MCP` · [![npm](https://img.shields.io/npm/v/go-agent-browser?style=flat-square&label=npm&color=111827)](https://www.npmjs.com/package/go-agent-browser) |
-| **[ResearchOS](https://github.com/nocorps-dev/ResearchOS)** | Local-first autonomous research engine where agents discover sources, extract claims with provenance, detect contradictions, and ship versioned reports. | `Rust` `SQLite` `MCP` `REST` |
-| **[BrainMesh](https://github.com/nocorps-dev/brainmesh)** | Collective intelligence infrastructure enabling AI agents across models and frameworks to share, verify, and reuse structured knowledge privately. | `Rust` `SQLite` |
-| **[BugHunter](https://github.com/NOCORPS/bughunter)** | Provider- and agent-independent debugging infrastructure with a unified security policy across CLI, MCP, A2A, REST, Rust, and Python SDKs. | `Rust` `Python` `MCP` `A2A` |
-| **[OpenClaw Email Sender](https://github.com/KANAGARAJ-M/openclaw-plugin-email-sender)** | Enterprise SMTP & IMAP plugin for OpenClaw AI Assistant with Handlebars templates, domain allowlisting, rate limiting, and OAuth2. | `TypeScript` `SMTP/IMAP` |
+| **[go-agent-browser](https://github.com/KANAGARAJ-M/go-agent-browser)** | Browser plugin for MCP clients with explicit task approval, visible execution, and manual sign-in. | `Node.js` `MCP` · [![npm](https://img.shields.io/npm/v/go-agent-browser?style=flat-square&label=npm&color=111827)](https://www.npmjs.com/package/go-agent-browser) |
+| **[ResearchOS](https://github.com/nocorps-dev/ResearchOS)** | Local-first research engine that discovers sources, extracts claims with provenance, detects contradictions, and generates versioned reports. | `Rust` `SQLite` `MCP` `REST` |
+| **[BrainMesh](https://github.com/nocorps-dev/brainmesh)** | Distributed knowledge infrastructure enabling services across runtimes and frameworks to share, verify, and reuse structured memory privately. | `Rust` `SQLite` |
+| **[BugHunter](https://github.com/NOCORPS/bughunter)** | Provider-independent debugging infrastructure with a unified security policy across CLI, MCP, REST, Rust, and Python SDKs. | `Rust` `Python` `MCP` `REST` |
+| **[OpenClaw Email Sender](https://github.com/KANAGARAJ-M/openclaw-plugin-email-sender)** | Enterprise SMTP & IMAP plugin for OpenClaw with Handlebars templates, domain allowlisting, rate limiting, and OAuth2. | `TypeScript` `SMTP/IMAP` |
 
 #### Languages & Utilities
 
 | Project | Description | Stack & Links |
 | :--- | :--- | :--- |
-| **[SENG](https://github.com/NOCORPS/seng)** | *Simple English Programming* — a C-based programming language built around *Logic Over Syntax*. | `C` `MIT` |
+| **[SENG](https://github.com/NOCORPS/seng)** | *Simple English Programming:* a C-based programming language built around *Logic Over Syntax*. | `C` `MIT` |
 | **[ID Generator Pro](https://github.com/NOCORPS/id_generator)** | Zero-dependency, cryptographically secure ID generator for Node.js and browsers with custom charsets and prefixes. | `TypeScript` · [![npm](https://img.shields.io/npm/v/id-generator-pro?style=flat-square&label=npm&color=111827)](https://www.npmjs.com/package/id-generator-pro) |
 
 #### Published Flutter & Dart Packages (`pub.dev`)
@@ -115,5 +115,5 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 ---
 
 <div align="center">
-  <sub>Open to collaborating on AI agent infrastructure, developer tools, and open-source software · <a href="mailto:hello@nocorps.org">hello@nocorps.org</a> · <a href="mailto:kanagarajm638@gmail.com">kanagarajm638@gmail.com</a></sub>
+  <sub>Open to collaborating on developer tools, systems software, and open-source projects · <a href="mailto:hello@nocorps.org">hello@nocorps.org</a> · <a href="mailto:kanagarajm638@gmail.com">kanagarajm638@gmail.com</a></sub>
 </div>
