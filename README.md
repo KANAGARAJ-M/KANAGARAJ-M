@@ -7,8 +7,7 @@
 Building local-first AI agent infrastructure, developer tools, programming languages, and cross-platform apps.
 
 <p>
-  <a href="https://portfolio.7rounds.xyz/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://nocorps.org/"><img src="https://img.shields.io/badge/NoCorps-111827?style=flat-square&logo=github&logoColor=white" alt="NoCorps" /></a>
+  <a href="https://nocorps.org/"><img src="https://img.shields.io/badge/NoCorps-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="NoCorps" /></a>
   <a href="https://x.com/nocorps_dev"><img src="https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.linkedin.com/in/kanagaraj-m-b86439227/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mkrcreations.dev@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
