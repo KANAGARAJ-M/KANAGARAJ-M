@@ -10,7 +10,8 @@ Building local-first AI agent infrastructure, developer tools, programming langu
   <a href="https://nocorps.org/"><img src="https://img.shields.io/badge/NoCorps-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="NoCorps" /></a>
   <a href="https://x.com/nocorps_dev"><img src="https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.linkedin.com/in/kanagaraj-m-b86439227/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mkrcreations.dev@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:hello@nocorps.org"><img src="https://img.shields.io/badge/hello@nocorps.org-111827?style=flat-square&logo=gmail&logoColor=white" alt="Company Email" /></a>
+  <a href="mailto:kanagarajm638@gmail.com"><img src="https://img.shields.io/badge/kanagarajm638@gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="Personal Email" /></a>
   <a href="https://github.com/sponsors/KANAGARAJ-M"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
   <a href="https://buymeacoffee.com/mkrcreations"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 </p>
@@ -114,5 +115,5 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 ---
 
 <div align="center">
-  <sub>Open to collaborating on AI agent infrastructure, developer tools, and open-source software · <a href="mailto:mkrcreations.dev@gmail.com">Get in touch</a></sub>
+  <sub>Open to collaborating on AI agent infrastructure, developer tools, and open-source software · <a href="mailto:hello@nocorps.org">hello@nocorps.org</a> · <a href="mailto:kanagarajm638@gmail.com">kanagarajm638@gmail.com</a></sub>
 </div>
