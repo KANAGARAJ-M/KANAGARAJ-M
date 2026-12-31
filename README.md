@@ -86,7 +86,7 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 ### Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KANAGARAJ-M&theme=gitdimmed&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=KANAGARAJ-M&theme=gitdimmed&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -107,8 +107,8 @@ Building local-first AI agent infrastructure, developer tools, programming langu
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=KANAGARAJ-M&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KANAGARAJ-M&theme=github-dark-blue&hide_border=true&background=0d1117" width="49%" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KANAGARAJ-M&theme=github_dark&hide_border=true&layout=compact&bg_color=0d1117" width="49%" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=KANAGARAJ-M&theme=github-dark-blue&hide_border=true&background=0d1117" height="180" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KANAGARAJ-M&theme=github_dark" height="180" alt="Top Languages" />
 </p>
 
 ---
