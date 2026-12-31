@@ -29,8 +29,9 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 ### Focus
 
 - **AI Agent Infrastructure** — Designing open protocols and local-first runtimes for autonomous agents (MCP, A2A, shared agent memory, browser control, and debugging).
-- **Systems & Languages** — Writing fast, low-overhead CLIs, compilers, and core infrastructure in **Rust** and **C**.
+- **Systems & Languages** — Writing fast, low-overhead CLIs, compilers, and backend services in **Rust**, **Go**, and **C**.
 - **Full-Stack & Cross-Platform** — Shipping developer tools, web apps, and published packages across **TypeScript**, **React**, **Node.js**, and **Flutter / Dart**.
+- **DevOps & Infrastructure** — Containerization, CI/CD pipelines, and automated deployments with **Docker**, **Kubernetes**, **GitHub Actions**, and **Linux**.
 
 ---
 
@@ -75,10 +76,10 @@ Building local-first AI agent infrastructure, developer tools, programming langu
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,ts,js,dart,py,java,kotlin&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=rust,go,c,cpp,ts,js,dart,py,java,kotlin&theme=dark" alt="Languages" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,sqlite,mongodb,firebase,git,docker,figma&theme=dark" alt="Frameworks and Tools" />
+  <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,sqlite,mongodb,firebase,docker,kubernetes,githubactions,linux,git,figma&theme=dark" alt="Frameworks, Databases, and DevOps" />
 </p>
 
 ---
